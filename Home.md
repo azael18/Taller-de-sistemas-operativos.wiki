@@ -2,10 +2,10 @@
 Implementación de LTSP (Linux Terminal Server Project).
 
 ### Integrantes:
-•       Álvaro Azael Rodríguez Rodríguez
-•       Sheldon Alexis Casillas Plascencia
-•       Eduardo Almeida Grover
-•       Jorge Alberto Ramos Carrillo
+•       Álvaro Azael Rodríguez Rodríguez<br>
+•       Sheldon Alexis Casillas Plascencia<br>
+•       Eduardo Almeida Grover<br>
+•       Jorge Alberto Ramos Carrillo<br>
 
 ### Objetivo:
 Poder implementar un LTSP utilizando Ubuntu, así como los paquetes que este nos proporciona.
