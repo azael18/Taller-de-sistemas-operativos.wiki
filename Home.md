@@ -1,6 +1,12 @@
 # Práctica:
 Implementación de LTSP (Linux Terminal Server Project).
 
+### Integrantes:
+•       Álvaro Azael Rodríguez Rodríguez
+•       Sheldon Alexis Casillas Plascencia
+•       Eduardo Almeida Grover
+•       Jorge Alberto Ramos Carrillo
+
 ### Objetivo:
 Poder implementar un LTSP utilizando Ubuntu, así como los paquetes que este nos proporciona.
 
@@ -13,8 +19,8 @@ Poder implementar un LTSP utilizando Ubuntu, así como los paquetes que este nos
 •	Práctica de los conocimientos adquiridos a través de tecnologías de la información.<br>
 
 ### Fundamento teórico o Introducción:
-Dado que en el mundo laboral es solicitado el uso de computadoras con mayor capacidad cada día, se han buscado maneras en las que se puedan optimizar los costos de estas mismas sin bajar su capacidad de procesamiento.
-Una de estas opciones es la implementación de un servidor con gran capacidad, tanto en procesamiento como almacenamiento. Además del manejo software bajo licencia no privativa, para que el costo baje todavía más al no usar licencias para los software complementarios (terceros), mantenimiento e incluso problemas de seguridad.
+Dado que en el mundo laboral es solicitado el uso de computadoras con mayor capacidad cada día, se han buscado maneras en las que se puedan optimizar los costos de estas mismas sin bajar su capacidad de procesamiento.<br>
+Una de estas opciones es la implementación de un servidor con gran capacidad, tanto en procesamiento como almacenamiento. Además del manejo software bajo licencia no privativa, para que el costo baje todavía más al no usar licencias para los software complementarios (terceros), mantenimiento e incluso problemas de seguridad.<br>
 Lo que se busca en esta documentación es la fácil implementación de este tipo de sistemas.
 
 ### Lugar de la practica:
